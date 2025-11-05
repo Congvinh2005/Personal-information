@@ -28,55 +28,7 @@
     "image": "/img/QRcode.png",
     "title": "Quét mã Qr"
   },
-  "social": [
-    {
-      "name": "Facebook",
-      "url": "https://www.facebook.com/sadoa.trum/",
-      "icon": "/img/facebook.png"
-    },
-    {
-      "name": "TikTok",
-      "url": "https://www.tiktok.com/@vinhzuize05",
-      "icon": "/img/tiktok.png"
-    },
-    {
-      "name": "Zalo",
-      "url": "https://zalo.me/0389783619",
-      "icon": "/img/zalo.webp"
-    },
-    {
-      "name": "YouTube",
-      "url": "https://www.youtube.com/@Chaoxiaoz",
-      "icon": "/img/youtube.jpg"
-    },
-    {
-      "name": "Messenger",
-      "url": "https://www.facebook.com/messages/t/100029725782382",
-      "icon": "/img/messenger.png"
-    },
-    {
-      "name": "Instagram",
-      "url": "https://www.instagram.com/vinhdz.05/",
-      "icon": "/img/instagram.png"
-    },
-    {
-      "name": "Locket",
-      "url": "https://locket.camera/links/ixQxA2mWqeMH4oCA8",
-      "icon": "/img/locket.png"
-    },
-    {
-      "name": "Mbbank",
-      "url": "#",
-      "icon": "/img/mbbank.png",
-      "isBank": true,
-      "bankInfo": {
-        "name": "(MB)Ngân hàng Quân Đội",
-        "accountNumber": "0389783619",
-        "accountName": "Đào Văn Vinh",
-        "qrCode": "/img/QRmbbank.jpg"
-      }
-    }
-  ],
+  "social": [],
   "certificates": [
     {
       "id": "sql",
